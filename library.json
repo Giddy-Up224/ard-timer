@@ -1,0 +1,21 @@
+{
+  "name": "ard_timer",
+  "version": "1.0.0",
+  "keywords": "Arduino, ESP32, timer, non-blocking",
+  "description": "Simple, non-blocking timer lib for Arduino and ESP32 based projects. Wrapper for blink-without-delay style timing.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Giddy-Up224/ard-timer"
+  },
+  "authors":
+  [
+    {
+        "name": "Giddy-Up224",
+        "email": "128929355+Giddy-Up224@users.noreply.github.com",
+        "maintainer": true
+    }
+  ],
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "headers": "ard_timer.h"
+}
