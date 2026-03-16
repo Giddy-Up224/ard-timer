@@ -26,5 +26,5 @@ void loop() {
 If you wish to reset the timer to its start value (0) to delay its expiration, simply call `reset()` like this:
 
 ```cpp
-pollTimer.reset();
+timer.reset();
 ```
