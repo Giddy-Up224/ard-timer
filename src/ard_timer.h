@@ -2,10 +2,10 @@
 
 #include <Arduino.h>
 
-class NbArdTimer {
+class ArdTimer {
 public:
-    NbArdTimer(unsigned long interval_ms);
-    ~NbArdTimer();
+    ArdTimer(unsigned long interval_ms);
+    ~ArdTimer();
 
     // True if expired
     bool expired();

@@ -1,10 +1,10 @@
 #include "ard_timer.h"
 
-NbArdTimer::NbArdTimer(unsigned long interval_ms) : _interval(interval_ms), _lastMillis(0) {}
+ArdTimer::ArdTimer(unsigned long interval_ms) : _interval(interval_ms), _lastMillis(0) {}
 
-NbArdTimer::~NbArdTimer() {}
+ArdTimer::~ArdTimer() {}
 
-bool NbArdTimer::expired() {
+bool ArdTimer::expired() {
     unsigned long now = millis();
     if (now - _lastMillis >= _interval) {
         _lastMillis = now;
@@ -13,6 +13,6 @@ bool NbArdTimer::expired() {
     return false;
 }
 
-void NbArdTimer::reset() {
+void ArdTimer::reset() {
     _lastMillis = millis();
 }

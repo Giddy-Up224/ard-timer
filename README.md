@@ -11,7 +11,7 @@
 #include <ard_timer.h>
 
 // 1000 ms timer
-NbArdTimer pollTimer(1000);
+ArdTimer pollTimer(1000);
 
 void setup() {
     // Initialize the serial communication
